@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine 💘</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #ffb6c1;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 350px;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 30px;
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 12px;
+      margin: 10px 0;
+      cursor: pointer;
+    }
+
+    .yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    .no {
+      background: white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>💖 RHEMA JIBUNOH EKELEDIRICHUKWU Will you be my valentine?💖</h1>
+
+    <button class="yes"
+      onclick="sendResponse('YES 💖')">
+      Yes
+    </button>
+
+    <button class="no"
+      onclick="sendResponse('NO 😅')">
+      No
+    </button>
+  </div>
+
+  <script>
+    function sendResponse(answer) {
+      const phone = "2348068826491"; // your WhatsApp number
+      const message = `I said ${answer}`;
+      const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+      window.location.href = url;
+    }
+  </script>
+
+</body>
+</html>
